@@ -301,7 +301,24 @@ html.theme-transition * {
   animation: lsm-compact 4.8s var(--ease-in-out) infinite;
 }
 
+/* Wrapped visual: the current story segment fills, like a tap-through story. */
+@keyframes wrapped-progress {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+.wrapped-progress {
+  animation: wrapped-progress 5s linear infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .wrapped-progress {
+    width: 60%;
+  }
+  .wrapped-progress,
   .lsm-wal,
   .lsm-compact,
   .rise,

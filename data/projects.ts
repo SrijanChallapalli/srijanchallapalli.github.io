@@ -1,4 +1,4 @@
-export type VisualKind = "chityap" | "lsm" | "applypilot" | "diligence";
+export type VisualKind = "chityap" | "lsm" | "applypilot" | "diligence" | "wrapped";
 
 export type Project = {
   slug: string;
@@ -35,6 +35,20 @@ export const projects: Project[] = [
     appStore: "https://apps.apple.com/us/app/chityap-challenges/id6757008313",
     privateNote: "Private repo",
     visual: "chityap",
+  },
+  {
+    slug: "ai-wrapped",
+    name: "AI Wrapped",
+    year: "2026",
+    category: "Data Analytics · Full Stack",
+    oneLiner: "Spotify Wrapped for your year of talking to AI coding agents.",
+    blurb:
+      "One command parses your local Claude Code, Codex, and Grok history into a year-in-review: prime-time hour, streaks, top projects, typos, swears vs. pleases. All analysis runs on your machine, and only totals reach the tap-through story, share card, and opt-in leaderboard. Co-built with Joey Kokinda; I built the landing page, leaderboard podium, and story styles.",
+    facts: ["3 agent sources", "Local-first parsing", "Opt-in leaderboard"],
+    stack: ["Node.js", "JavaScript", "SQLite", "MCP", "Cloudflare Tunnel", "HTML/CSS"],
+    live: "https://aiwrapped.pyras.org",
+    github: "https://github.com/joeykokinda/wrapped",
+    visual: "wrapped",
   },
   {
     slug: "lsm-storage-engine",
